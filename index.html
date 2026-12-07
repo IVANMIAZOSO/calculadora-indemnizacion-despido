@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de indemnización por despido 2026 (gratis y al momento)</title>
+<meta name="description" content="Calcula gratis tu indemnización por despido improcedente, objetivo o fin de contrato temporal, con el régimen anterior y posterior a la reforma de 2012, y estima tu finiquito.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/calculadora-indemnizacion-despido/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de indemnización por despido 2026 (gratis y al momento)">
+<meta property="og:description" content="Calcula gratis tu indemnización por despido improcedente, objetivo o fin de contrato temporal, con el régimen anterior y posterior a la reforma de 2012, y estima tu finiquito.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/calculadora-indemnizacion-despido/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/calculadora-indemnizacion-despido/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de indemnización por despido", "url": "https://ivanmiazoso.github.io/calculadora-indemnizacion-despido/", "description": "Calcula gratis tu indemnización por despido improcedente, objetivo o fin de contrato temporal, con el régimen anterior y posterior a la reforma de 2012, y estima tu finiquito.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto me corresponde por despido improcedente?", "acceptedAnswer": {"@type": "Answer", "text": "33 días de salario por año trabajado, con un máximo de 24 mensualidades (720 días). Si empezaste antes del 12 de febrero de 2012, el tiempo anterior se paga a 45 días por año (con un tope de 42 mensualidades en los casos en que ese periodo ya supere los 720 días)."}}, {"@type": "Question", "name": "¿Y por despido objetivo?", "acceptedAnswer": {"@type": "Answer", "text": "20 días de salario por año trabajado, con un máximo de 12 mensualidades. Es el despido por causas económicas, técnicas, organizativas o de producción, entre otras."}}, {"@type": "Question", "name": "¿Cuánto es la indemnización por fin de contrato temporal?", "acceptedAnswer": {"@type": "Answer", "text": "12 días de salario por año trabajado en los contratos temporales que lo prevén (por ejemplo, el contrato por circunstancias de la producción)."}}, {"@type": "Question", "name": "¿El despido disciplinario tiene indemnización?", "acceptedAnswer": {"@type": "Answer", "text": "Si es procedente, no. Si el juzgado lo declara improcedente, se paga la indemnización del despido improcedente (salvo que la empresa opte por readmitir)."}}, {"@type": "Question", "name": "¿Qué salario se usa para calcular la indemnización?", "acceptedAnswer": {"@type": "Answer", "text": "El salario bruto anual con pagas extra prorrateadas y complementos salariales, dividido entre 365 para obtener el salario diario."}}, {"@type": "Question", "name": "¿Cómo se cuentan los periodos de menos de un año?", "acceptedAnswer": {"@type": "Answer", "text": "Se prorratean por meses: los periodos inferiores a un año se cuentan por meses, y una fracción de mes se redondea a mes completo, según la práctica habitual de los tribunales."}}, {"@type": "Question", "name": "¿La indemnización por despido tributa en el IRPF?", "acceptedAnswer": {"@type": "Answer", "text": "Está exenta hasta la cuantía obligatoria según el Estatuto de los Trabajadores, con un límite de 180.000 €. La parte que supere lo obligatorio, o la pactada por encima, tributa."}}, {"@type": "Question", "name": "¿Qué es el finiquito?", "acceptedAnswer": {"@type": "Answer", "text": "Es la liquidación de lo que te debe la empresa al terminar la relación: salario de los días trabajados del mes, vacaciones no disfrutadas y la parte proporcional de pagas extra si no las tienes prorrateadas. Es distinto de la indemnización."}}]}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">⚖️ Indemnización por Despido</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Gratis · Sin registro</span>
+<h1>Calculadora de indemnización por despido</h1>
+<p class="lead">Calcula en segundos cuánto te corresponde por despido improcedente, objetivo o fin de contrato, con las reglas del Estatuto de los Trabajadores.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<div class="ad-slot" data-slot="top"></div>
+<section class="card">
+<h2>Calcula tu indemnización</h2>
+<div class="grid">
+<div><label for="ini">Fecha de inicio de la relación laboral</label><input id="ini" type="date" value="2018-03-01"></div>
+<div><label for="fin">Fecha del despido</label><input id="fin" type="date"></div>
+<div><label for="sal">Salario bruto anual (con pagas extra)</label><input id="sal" type="number" inputmode="decimal" min="0" step="100" value="24000"></div>
+<div><label for="tipo">Tipo de extinción</label><select id="tipo"><option value="imp">Despido improcedente</option><option value="obj">Despido objetivo / ERE</option><option value="tmp">Fin de contrato temporal</option></select></div>
+<div><label for="vac">Días de vacaciones pendientes (opcional)</label><input id="vac" type="number" min="0" step="1" value="0"></div>
+</div>
+<div class="result" aria-live="polite">
+<div class="muted">Indemnización estimada</div>
+<div class="big" id="r-total">–</div>
+<div class="kv">
+<div>Antigüedad computada</div><div id="r-ant">–</div>
+<div>Salario diario</div><div id="r-dia">–</div>
+<div>Días de indemnización</div><div id="r-dias">–</div>
+<div id="r-tope-l">Tope aplicado</div><div id="r-tope">–</div>
+<div>Vacaciones no disfrutadas (finiquito)</div><div id="r-vac">–</div>
+</div>
+<p class="hint" id="r-detalle"></p>
+</div>
+<div class="row-actions"><button class="secondary" id="share" type="button">Copiar resultado</button></div>
+</section>
+
+<section class="cta" data-lead-box>
+<h2>¿Crees que te corresponde más?</h2>
+<p>Un abogado laboralista puede revisar tu carta de despido gratis y decirte si conviene reclamar. Recuerda: tienes <strong>20 días hábiles</strong> para impugnar el despido.</p>
+<form data-lead>
+<div class="grid">
+<div><label for="l-nombre">Nombre</label><input id="l-nombre" name="nombre" required></div>
+<div><label for="l-email">Email</label><input id="l-email" name="email" type="email" required></div>
+<div><label for="l-tel">Teléfono</label><input id="l-tel" name="telefono" type="tel"></div>
+<div><label for="l-prov">Provincia</label><input id="l-prov" name="provincia"></div>
+</div>
+<input type="hidden" name="origen" value="indemnizacion-despido"><input type="hidden" name="resultado" id="l-res">
+<p><label><input type="checkbox" required style="width:auto"> Acepto la <a href="privacidad.html" style="color:#fff">política de privacidad</a> y que un profesional me contacte.</label></p>
+<button type="submit">Quiero una revisión gratuita</button>
+</form>
+</section>
+
+<section class="card" data-aff-block>
+<h2>Recursos recomendados</h2>
+<ul class="aff-list">
+<li><a data-aff="abogado">Abogados laboralistas online →</a></li>
+<li><a data-aff="empleo">Encuentra tu próximo empleo →</a></li>
+<li><a data-aff="formacion">Cursos para reciclarte profesionalmente →</a></li>
+</ul>
+<p class="disclosure">Enlaces de afiliado: podemos recibir una comisión sin coste para ti.</p>
+</section>
+
+<div class="ad-slot" data-slot="mid"></div>
+
+<section class="card">
+<h2>Cómo se calcula la indemnización por despido</h2>
+<table><thead><tr><th>Tipo</th><th>Días por año</th><th>Tope</th></tr></thead><tbody>
+<tr><td>Improcedente (desde 12/02/2012)</td><td>33</td><td>24 mensualidades (720 días)</td></tr>
+<tr><td>Improcedente (antes de 12/02/2012)</td><td>45</td><td>42 mensualidades (régimen transitorio)</td></tr>
+<tr><td>Objetivo / ERE</td><td>20</td><td>12 mensualidades (360 días)</td></tr>
+<tr><td>Fin de contrato temporal</td><td>12</td><td>Sin tope</td></tr>
+</tbody></table>
+<p>La fórmula general es: <strong>salario diario × días por año × años trabajados</strong>. El salario diario se obtiene dividiendo el salario bruto anual (con pagas extra) entre 365.</p>
+<p>Si tu contrato empezó antes de la reforma laboral de 2012, se calcula por tramos: el tiempo hasta el 12 de febrero de 2012 a 45 días por año y el posterior a 33 días. El total no puede superar 720 días salvo que el primer tramo ya los supere; en ese caso se queda en lo generado hasta 2012, con un máximo de 1.260 días (42 mensualidades).</p>
+<div class="note">Cálculo orientativo. Convenios colectivos, salarios variables, grupos de empresa o un despido nulo pueden cambiar el importe. Si vas a firmar o reclamar, consulta con un abogado laboralista o tu sindicato.</div>
+</section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Cuánto me corresponde por despido improcedente?</summary><p>33 días de salario por año trabajado, con un máximo de 24 mensualidades (720 días). Si empezaste antes del 12 de febrero de 2012, el tiempo anterior se paga a 45 días por año (con un tope de 42 mensualidades en los casos en que ese periodo ya supere los 720 días).</p></details><details><summary>¿Y por despido objetivo?</summary><p>20 días de salario por año trabajado, con un máximo de 12 mensualidades. Es el despido por causas económicas, técnicas, organizativas o de producción, entre otras.</p></details><details><summary>¿Cuánto es la indemnización por fin de contrato temporal?</summary><p>12 días de salario por año trabajado en los contratos temporales que lo prevén (por ejemplo, el contrato por circunstancias de la producción).</p></details><details><summary>¿El despido disciplinario tiene indemnización?</summary><p>Si es procedente, no. Si el juzgado lo declara improcedente, se paga la indemnización del despido improcedente (salvo que la empresa opte por readmitir).</p></details><details><summary>¿Qué salario se usa para calcular la indemnización?</summary><p>El salario bruto anual con pagas extra prorrateadas y complementos salariales, dividido entre 365 para obtener el salario diario.</p></details><details><summary>¿Cómo se cuentan los periodos de menos de un año?</summary><p>Se prorratean por meses: los periodos inferiores a un año se cuentan por meses, y una fracción de mes se redondea a mes completo, según la práctica habitual de los tribunales.</p></details><details><summary>¿La indemnización por despido tributa en el IRPF?</summary><p>Está exenta hasta la cuantía obligatoria según el Estatuto de los Trabajadores, con un límite de 180.000 €. La parte que supere lo obligatorio, o la pactada por encima, tributa.</p></details><details><summary>¿Qué es el finiquito?</summary><p>Es la liquidación de lo que te debe la empresa al terminar la relación: salario de los días trabajados del mes, vacaciones no disfrutadas y la parte proporcional de pagas extra si no las tienes prorrateadas. Es distinto de la indemnización.</p></details></section>
+
+</main>
+<footer><div class="wrap">
+<p>Herramienta gratuita e informativa. No sustituye el asesoramiento profesional. Los cálculos se hacen en tu navegador: no guardamos tus datos.</p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
