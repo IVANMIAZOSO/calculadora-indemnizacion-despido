@@ -5,5 +5,6 @@ window.SITE_CONFIG = {
   adsenseSlots: {},     // opcional: {top:"1234567890", mid:"..."}
   amazonTag: "",        // ID de Amazon Afiliados España, p.ej. "tuetiqueta-21"
   formEndpoint: "",     // p.ej. "https://formsubmit.co/tu@email.com" (gratis, sin cuenta; confirma el 1er envío por email)
-  affiliateLinks: {"abogado": "", "empleo": "", "formacion": ""}
+  affiliateLinks: {"abogado": "", "empleo": "", "formacion": ""},
+  counter: {ns: "ivanmiazoso-nichos", key: "calculadora-indemnizacion-despido"}  // contador público gratuito (abacus.jasoncameron.dev), sin cuenta
 };

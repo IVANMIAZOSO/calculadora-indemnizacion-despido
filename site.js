@@ -4,6 +4,16 @@
   var C = window.SITE_CONFIG || {};
   function track(name){ try{ if(window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:name,title:name,event:true}); } }catch(e){} }
   window.siteTrack = track;
+  // Contador de visitas gratuito sin cuenta (abacus.jasoncameron.dev). Lectura: /get/<ns>/<key>
+  if(C.counter && C.counter.key && !/^(localhost|127\.)/.test(location.hostname)){
+    var ck='cnt-'+C.counter.key, now=Date.now(), last=+(sessionStorage.getItem(ck)||0);
+    var verb = (now-last>30*60*1000) ? 'hit' : 'get';
+    fetch('https://abacus.jasoncameron.dev/'+verb+'/'+C.counter.ns+'/'+C.counter.key).then(function(r){return r.json();}).then(function(d){
+      if(verb==='hit') sessionStorage.setItem(ck,String(now));
+      var el=document.getElementById('visit-count');
+      if(el && d && d.value>=100){ el.textContent='👀 '+d.value.toLocaleString('es-ES')+' visitas'; el.classList.remove('hidden'); }
+    }).catch(function(){});
+  }
   // Analítica GoatCounter (gratis, sin cookies)
   if(C.goatcounter){
     var s=document.createElement('script'); s.async=true; s.src='https://gc.zgo.at/count.js';
