@@ -33,6 +33,7 @@ function calc(){
   const lr=$('l-res'); if(lr) lr.value=`${$('tipo').selectedOptions[0].text}: ${fmt(total)} (${$('r-ant').textContent})`;
 }
 ['ini','fin','sal','tipo','vac'].forEach(id=>$(id).addEventListener('input',calc));
-$('share').addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(`Mi indemnización estimada: ${$('r-total').textContent} — ${location.href}`); $('share').textContent='¡Copiado!'; window.siteTrack&&siteTrack('share');});
+$('share').addEventListener('click',async()=>{ const t=`Mi indemnización estimada por ${$('tipo').selectedOptions[0].text.toLowerCase()}: ${$('r-total').textContent} (${$('r-ant').textContent} trabajados). Calcúlalo tú:`;
+  try{ if(navigator.share) await navigator.share({title:document.title,text:t,url:location.href}); else { await navigator.clipboard.writeText(t+' '+location.href); $('share').textContent='¡Copiado!'; } }catch(e){} window.siteTrack&&siteTrack('share'); });
 let tracked=false; $('sal').addEventListener('change',()=>{if(!tracked&&window.siteTrack){siteTrack('calc-used');tracked=true;}});
 calc();
